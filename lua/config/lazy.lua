@@ -44,7 +44,7 @@ require('rose-pine').setup({
 
 require('catppuccin').setup({
   styles = {
-    comments = {},
+    comments = { 'italic' },
     conditionals = {},
     miscs = {},
   },

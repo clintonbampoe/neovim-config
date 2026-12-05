@@ -12,8 +12,8 @@ return {
       },
       sections = {
         lualine_a = { 'mode' },
-        lualine_b = { 'branch', 'diff', 'diagnostics' },
-        lualine_c = { 'filename' },
+        lualine_b = { 'branch', 'diagnostics' },
+        lualine_c = { 'filename', 'diff' },
         lualine_x = { 'location' },
         lualine_y = { 'filetype' },
         lualine_z = { 'progress' },
